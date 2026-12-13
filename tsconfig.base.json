@@ -1,7 +1,0 @@
-{
-  "extends": "@total-typescript/tsconfig/tsc/dom/library",
-  "compilerOptions": {
-    "typeRoots": ["@types"],
-    "types": ["premid"]
-  }
-}
